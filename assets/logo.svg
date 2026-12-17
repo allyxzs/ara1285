@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="ARA 1285 Commercial Project Manager logo">
+  <rect width="256" height="256" rx="52" fill="#0b1220"/>
+  <rect x="34" y="46" width="52" height="164" rx="14" fill="rgba(148,184,226,0.14)" stroke="#64748b" stroke-width="5"/>
+  <rect x="102" y="46" width="52" height="164" rx="14" fill="rgba(125,211,252,0.16)" stroke="#38bdf8" stroke-width="5"/>
+  <rect x="170" y="46" width="52" height="164" rx="14" fill="rgba(226,232,240,0.14)" stroke="#cbd5e1" stroke-width="5"/>
+  <rect x="44" y="62" width="32" height="26" rx="7" fill="#94a3b8"/>
+  <rect x="44" y="100" width="32" height="26" rx="7" fill="#64748b"/>
+  <rect x="112" y="62" width="32" height="26" rx="7" fill="#7dd3fc"/>
+  <rect x="112" y="100" width="32" height="26" rx="7" fill="#38bdf8"/>
+  <rect x="112" y="138" width="32" height="26" rx="7" fill="#fbbf24"/>
+  <rect x="180" y="62" width="32" height="26" rx="7" fill="#e2e8f0"/>
+  <path d="M76 75 H102 M154 113 H180" stroke="#bae6fd" stroke-width="6" stroke-linecap="round" stroke-dasharray="1 12"/>
+</svg>
